@@ -60,8 +60,29 @@ Click the userscript manager icon and open the Nexus Patch menu to toggle featur
 | Game blocking | Removal of Playables and gaming sections |
 | Ad blocking | Network, cosmetic and player-level ad filtering |
 | Copy ad report | Copies a diagnostic report of the current page and offers GitHub / GreasyFork links |
+| Keyboard shortcuts | Opens the shortcut editor to view, rebind or reset every shortcut |
 
 Toggles are stored by the userscript manager and survive reloads. Logo toggles are applied and reverted immediately, without reloading the page.
+
+#### Keyboard Shortcuts
+
+The script listens for keyboard shortcuts while you watch a video on YouTube or YouTube Music. Each action shows a short on-screen indicator. Default shortcuts:
+
+| Shortcut | Action |
+|---|---|
+| Alt + ← | Back 10 seconds |
+| Alt + → | Forward 10 seconds |
+| Alt + ↑ | Speed up by 0.25× (range 0.25×–4×) |
+| Alt + ↓ | Slow down by 0.25× |
+| Alt + 0 | Reset speed to 1× |
+| Alt + M | Cinema mode — hides the page around the player and fills the screen |
+| Alt + L | Loop the video on or off |
+| Alt + Shift + ← / → | Back / forward 30 seconds |
+| Alt + P | Picture-in-Picture on or off |
+| Alt + S | Copy the current video frame to the clipboard (falls back to a PNG download) |
+| Alt + H | Open the shortcut settings |
+
+Every shortcut can be changed. Open **Keyboard shortcuts** from the menu (or press Alt + H), click a shortcut and press the new key combination. Esc cancels the recording, and any combination that is already in use is removed from the other action. **Reset defaults** brings the original keys back. Bindings are stored by the userscript manager, so they survive reloads. The same panel has a **Remember speed on new videos** checkbox that keeps your chosen playback speed for the next video. Shortcuts are ignored while you type in a text field and do nothing when no video is present.
 
 #### Ad Report
 
@@ -75,7 +96,7 @@ If the browser blocks clipboard access, the same panel selects the report text s
 
 #### Languages
 
-Menu labels, on/off states, the ad report panel and console summaries are translated for every language the script ships with: English, Turkish, Spanish, German, French, Russian, Brazilian Portuguese and Italian. The script picks the best match from your browser's language list and falls back to English, so no configuration is needed.
+Menu labels, on/off states, the ad report panel, the shortcut settings and console summaries are translated for every language the script ships with: English, Turkish, Spanish, German, French, Russian, Brazilian Portuguese and Italian. The script picks the best match from your browser's language list and falls back to English, so no configuration is needed.
 
 #### Console Debugging
 
@@ -175,6 +196,8 @@ yt-nexuspatch/
 ├── LICENSE
 ├── README.md
 ├── greasyfork-descriptions.md
+├── dist/
+│   └── yt-nexuspatch-5.3.0.zip
 ├── social/
 │   └── promo-posts.md
 └── yt-nexuspatch.user.js
