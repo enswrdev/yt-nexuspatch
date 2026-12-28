@@ -8,15 +8,15 @@
 // @name:pt-BR          YT + Music Nexus Patch
 // @name:it             YT + Music Nexus Patch
 // @namespace           https://greasyfork.org/users/ensar
-// @version             5.2.0
-// @description         One Nexus. Two Platforms. A Better Experience. A growing collection of enhancements and customizations for YouTube and YouTube Music, bringing both platforms together under one unified experience. Currently features custom Premium-inspired logos with light and dark theme support, a built-in network-level ad blocker with a one-click diagnostic report tool, and automatic updates.
-// @description:tr      Tek Merkez. İki Platform. Daha İyi Bir Deneyim. YouTube ve YouTube Music için geliştirilen, her iki platformu tek bir bütünleşik deneyimde buluşturan özelleştirmeler ve iyileştirmeler koleksiyonu. Şu anda açık ve koyu tema desteği ile Premium tarzı özel logolar, tek tuşla teşhis raporu alabilen yerleşik ağ seviyesinde reklam engelleyici ve otomatik güncelleme desteği sunar.
-// @description:es      Un solo centro. Dos plataformas. Una mejor experiencia. Una colección de mejoras y personalizaciones para YouTube y YouTube Music que reúne ambas plataformas en una experiencia unificada. Actualmente incluye logotipos personalizados inspirados en Premium, compatibles con los temas claro y oscuro, y actualización automática.
-// @description:de      Ein Zentrum. Zwei Plattformen. Ein besseres Erlebnis. Eine Sammlung von Erweiterungen und Anpassungen für YouTube und YouTube Music, die beide Plattformen in einem einheitlichen Erlebnis vereint. Derzeit mit benutzerdefinierten, von Premium inspirierten Logos, Unterstützung für helle und dunkle Designs sowie automatischer Aktualisierung.
-// @description:fr      Un seul centre. Deux plateformes. Une meilleure expérience. Une collection d'améliorations et de personnalisations pour YouTube et YouTube Music, réunissant les deux plateformes dans une expérience unifiée. Inclut actuellement des logos personnalisés inspirés de Premium, compatibles avec les thèmes clair et sombre, ainsi qu'une mise à jour automatique.
-// @description:ru      Один центр. Две платформы. Лучший опыт. Коллекция улучшений и настроек для YouTube и YouTube Music, объединяющая обе платформы в единую экосистему. В текущей версии доступны пользовательские логотипы в стиле Premium с поддержкой светлой и тёмной тем оформления и автоматическим обновлением.
-// @description:pt-BR   Um só lugar. Duas plataformas. Uma experiência melhor. Uma coleção de melhorias e personalizações para YouTube e YouTube Music, reunindo ambas as plataformas em uma experiência unificada. Atualmente inclui logotipos personalizados inspirados no Premium, compatibilidade com temas claro e escuro e atualização automática.
-// @description:it      Un unico centro. Due piattaforme. Un'esperienza migliore. Una raccolta di miglioramenti e personalizzazioni per YouTube e YouTube Music, che riunisce entrambe le piattaforme in un'esperienza unificata. Attualmente include loghi personalizzati ispirati a Premium, supporto per i temi chiaro e scuro e aggiornamento automatico.
+// @version             5.3.0
+// @description         One Nexus. Two Platforms. A Better Experience. A growing collection of enhancements and customizations for YouTube and YouTube Music, bringing both platforms together under one unified experience. Currently features custom Premium-inspired logos with light and dark theme support, a built-in network-level ad blocker with a one-click diagnostic report tool, customizable keyboard shortcuts and automatic updates.
+// @description:tr      Tek Merkez. İki Platform. Daha İyi Bir Deneyim. YouTube ve YouTube Music için geliştirilen, her iki platformu tek bir bütünleşik deneyimde buluşturan özelleştirmeler ve iyileştirmeler koleksiyonu. Şu anda açık ve koyu tema desteği ile Premium tarzı özel logolar, tek tuşla teşhis raporu alabilen yerleşik ağ seviyesinde reklam engelleyici, özelleştirilebilir klavye kısayolları ve otomatik güncelleme desteği sunar.
+// @description:es      Un solo centro. Dos plataformas. Una mejor experiencia. Una colección de mejoras y personalizaciones para YouTube y YouTube Music que reúne ambas plataformas en una experiencia unificada. Actualmente incluye logotipos personalizados inspirados en Premium, compatibles con los temas claro y oscuro, atajos de teclado personalizables y actualización automática.
+// @description:de      Ein Zentrum. Zwei Plattformen. Ein besseres Erlebnis. Eine Sammlung von Erweiterungen und Anpassungen für YouTube und YouTube Music, die beide Plattformen in einem einheitlichen Erlebnis vereint. Derzeit mit benutzerdefinierten, von Premium inspirierten Logos, Unterstützung für helle und dunkle Designs, anpassbare Tastenkürzel sowie automatischer Aktualisierung.
+// @description:fr      Un seul centre. Deux plateformes. Une meilleure expérience. Une collection d'améliorations et de personnalisations pour YouTube et YouTube Music, réunissant les deux plateformes dans une expérience unifiée. Inclut actuellement des logos personnalisés inspirés de Premium, compatibles avec les thèmes clair et sombre, des raccourcis clavier personnalisables ainsi qu'une mise à jour automatique.
+// @description:ru      Один центр. Две платформы. Лучший опыт. Коллекция улучшений и настроек для YouTube и YouTube Music, объединяющая обе платформы в единую экосистему. В текущей версии доступны пользовательские логотипы в стиле Premium с поддержкой светлой и тёмной тем оформления, настраиваемыми горячими клавишами и автоматическим обновлением.
+// @description:pt-BR   Um só lugar. Duas plataformas. Uma experiência melhor. Uma coleção de melhorias e personalizações para YouTube e YouTube Music, reunindo ambas as plataformas em uma experiência unificada. Atualmente inclui logotipos personalizados inspirados no Premium, compatibilidade com temas claro e escuro, atalhos de teclado personalizáveis e atualização automática.
+// @description:it      Un unico centro. Due piattaforme. Un'esperienza migliore. Una raccolta di miglioramenti e personalizzazioni per YouTube e YouTube Music, che riunisce entrambe le piattaforme in un'esperienza unificata. Attualmente include loghi personalizzati ispirati a Premium, supporto per i temi chiaro e scuro, scorciatoie da tastiera personalizzabili e aggiornamento automatico.
 // @supportURL          https://github.com/enswrdev/yt-nexuspatch/issues
 // @icon                https://images.icon-icons.com/1099/PNG/512/1485482355-youtube_78661.png
 // @author              еиsаг
@@ -72,7 +72,16 @@
             total: 'total events', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Copy ad report', reportCopied: 'Ad report copied to clipboard',
             reportFailed: 'Could not copy automatically - select and copy the text below',
-            openIssue: 'Open GitHub issue', feedback: 'GreasyFork feedback', close: 'Close'
+            openIssue: 'Open GitHub issue', feedback: 'GreasyFork feedback', close: 'Close',
+            shortcuts: 'Keyboard shortcuts', shortcutsHint: 'Click a shortcut, then press the new keys. ESC key discards changes.',
+            pressKeys: 'Press keys…', resetDefaults: 'Reset defaults', rememberSpeed: 'Remember speed on new videos',
+            shortcutSeekBack10: 'Back 10 seconds', shortcutSeekForward10: 'Forward 10 seconds',
+            shortcutSeekBack30: 'Back 30 seconds', shortcutSeekForward30: 'Forward 30 seconds',
+            shortcutSpeedUp: 'Speed up', shortcutSpeedDown: 'Slow down', shortcutSpeedReset: 'Reset speed',
+            shortcutCinemaMode: 'Cinema mode', shortcutLoopVideo: 'Loop video', shortcutPip: 'Picture-in-Picture',
+            shortcutScreenshot: 'Copy video frame', shortcutOpenShortcuts: 'Shortcut settings',
+            frameCopied: 'Video frame copied to clipboard', frameSaved: 'Video frame saved as PNG',
+            frameFailed: 'Could not capture the video frame'
         },
         tr: {
             debug: 'Konsol debug', ytLogo: 'YouTube Premium logo', musicLogo: 'YouTube Music Premium logo',
@@ -80,7 +89,16 @@
             total: 'toplam olay', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Reklam raporu kopyala', reportCopied: 'Reklam raporu panoya kopyalandı',
             reportFailed: 'Otomatik kopyalanamadı - aşağıdaki metni seçip kopyalayın',
-            openIssue: 'GitHub sorunu aç', feedback: 'GreasyFork geri bildirim', close: 'Kapat'
+            openIssue: 'GitHub sorunu aç', feedback: 'GreasyFork geri bildirim', close: 'Kapat',
+            shortcuts: 'Klavye kısayolları', shortcutsHint: 'Bir kısayola tıklayın, sonra yeni tuşlara basın. ESC, değişiklikleri iptal eder.',
+            pressKeys: 'Tuşlara basın…', resetDefaults: 'Varsayılanlara dön', rememberSpeed: 'Yeni videolarda hızı hatırla',
+            shortcutSeekBack10: '10 saniye geri', shortcutSeekForward10: '10 saniye ileri',
+            shortcutSeekBack30: '30 saniye geri', shortcutSeekForward30: '30 saniye ileri',
+            shortcutSpeedUp: 'Hızı artır', shortcutSpeedDown: 'Hızı azalt', shortcutSpeedReset: 'Hızı sıfırla',
+            shortcutCinemaMode: 'Sinema modu', shortcutLoopVideo: 'Video döngüsü', shortcutPip: 'Resim içinde resim',
+            shortcutScreenshot: 'Video karesini kopyala', shortcutOpenShortcuts: 'Kısayol ayarları',
+            frameCopied: 'Video karesi panoya kopyalandı', frameSaved: 'Video karesi PNG olarak kaydedildi',
+            frameFailed: 'Video karesi yakalanamadı'
         },
         es: {
             debug: 'Depuración en consola', ytLogo: 'Logotipo de YouTube Premium', musicLogo: 'Logotipo de YouTube Music Premium',
@@ -88,7 +106,16 @@
             total: 'eventos totales', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Copiar informe de anuncios', reportCopied: 'Informe copiado al portapapeles',
             reportFailed: 'No se pudo copiar automáticamente: selecciona y copia el texto de abajo',
-            openIssue: 'Abrir issue en GitHub', feedback: 'Comentarios en GreasyFork', close: 'Cerrar'
+            openIssue: 'Abrir issue en GitHub', feedback: 'Comentarios en GreasyFork', close: 'Cerrar',
+            shortcuts: 'Atajos de teclado', shortcutsHint: 'Haz clic en un atajo y pulsa las nuevas teclas. Esc cancela.',
+            pressKeys: 'Pulsa las teclas…', resetDefaults: 'Restablecer', rememberSpeed: 'Recordar velocidad en nuevos vídeos',
+            shortcutSeekBack10: 'Retroceder 10 segundos', shortcutSeekForward10: 'Avanzar 10 segundos',
+            shortcutSeekBack30: 'Retroceder 30 segundos', shortcutSeekForward30: 'Avanzar 30 segundos',
+            shortcutSpeedUp: 'Aumentar velocidad', shortcutSpeedDown: 'Reducir velocidad', shortcutSpeedReset: 'Restablecer velocidad',
+            shortcutCinemaMode: 'Modo cine', shortcutLoopVideo: 'Repetir video', shortcutPip: 'Imagen en imagen',
+            shortcutScreenshot: 'Copiar fotograma', shortcutOpenShortcuts: 'Ajustes de atajos',
+            frameCopied: 'Fotograma copiado al portapapeles', frameSaved: 'Fotograma guardado como PNG',
+            frameFailed: 'No se pudo capturar el fotograma'
         },
         de: {
             debug: 'Konsolen-Debug', ytLogo: 'YouTube-Premium-Logo', musicLogo: 'YouTube Music-Premium-Logo',
@@ -96,7 +123,16 @@
             total: 'Ereignisse insgesamt', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Werbebericht kopieren', reportCopied: 'Werbebericht in die Zwischenablage kopiert',
             reportFailed: 'Automatisches Kopieren fehlgeschlagen - Text unten markieren und kopieren',
-            openIssue: 'GitHub-Issue öffnen', feedback: 'GreasyFork-Feedback', close: 'Schließen'
+            openIssue: 'GitHub-Issue öffnen', feedback: 'GreasyFork-Feedback', close: 'Schließen',
+            shortcuts: 'Tastenkürzel', shortcutsHint: 'Klicke auf ein Kürzel und drücke die neuen Tasten. Esc bricht ab.',
+            pressKeys: 'Tasten drücken…', resetDefaults: 'Standard wiederherstellen', rememberSpeed: 'Geschwindigkeit bei neuen Videos merken',
+            shortcutSeekBack10: '10 Sekunden zurück', shortcutSeekForward10: '10 Sekunden vor',
+            shortcutSeekBack30: '30 Sekunden zurück', shortcutSeekForward30: '30 Sekunden vor',
+            shortcutSpeedUp: 'Schneller', shortcutSpeedDown: 'Langsamer', shortcutSpeedReset: 'Geschwindigkeit zurücksetzen',
+            shortcutCinemaMode: 'Kinomodus', shortcutLoopVideo: 'Video wiederholen', shortcutPip: 'Bild-in-Bild',
+            shortcutScreenshot: 'Videobild kopieren', shortcutOpenShortcuts: 'Kürzeleinstellungen',
+            frameCopied: 'Videobild in die Zwischenablage kopiert', frameSaved: 'Videobild als PNG gespeichert',
+            frameFailed: 'Videobild konnte nicht erfasst werden'
         },
         fr: {
             debug: 'Débogage console', ytLogo: 'Logo YouTube Premium', musicLogo: 'Logo YouTube Music Premium',
@@ -104,7 +140,16 @@
             total: 'événements au total', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Copier le rapport de pubs', reportCopied: 'Rapport copié dans le presse-papiers',
             reportFailed: "Copie automatique impossible - sélectionnez et copiez le texte ci-dessous",
-            openIssue: 'Ouvrir un ticket GitHub', feedback: 'Avis sur GreasyFork', close: 'Fermer'
+            openIssue: 'Ouvrir un ticket GitHub', feedback: 'Avis sur GreasyFork', close: 'Fermer',
+            shortcuts: 'Raccourcis clavier', shortcutsHint: 'Cliquez sur un raccourci puis appuyez sur les nouvelles touches. Échap annule.',
+            pressKeys: 'Appuyez sur les touches…', resetDefaults: 'Réinitialiser', rememberSpeed: 'Mémoriser la vitesse sur les nouvelles vidéos',
+            shortcutSeekBack10: 'Reculer de 10 secondes', shortcutSeekForward10: 'Avancer de 10 secondes',
+            shortcutSeekBack30: 'Reculer de 30 secondes', shortcutSeekForward30: 'Avancer de 30 secondes',
+            shortcutSpeedUp: 'Accélérer', shortcutSpeedDown: 'Ralentir', shortcutSpeedReset: 'Réinitialiser la vitesse',
+            shortcutCinemaMode: 'Mode cinéma', shortcutLoopVideo: 'Lire en boucle', shortcutPip: "Image dans l'image",
+            shortcutScreenshot: "Copier l'image vidéo", shortcutOpenShortcuts: 'Réglages des raccourcis',
+            frameCopied: 'Image copiée dans le presse-papiers', frameSaved: 'Image enregistrée en PNG',
+            frameFailed: "Impossible de capturer l'image"
         },
         ru: {
             debug: 'Отладка в консоли', ytLogo: 'Логотип YouTube Premium', musicLogo: 'Логотип YouTube Music Premium',
@@ -112,7 +157,16 @@
             total: 'всего событий', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Скопировать отчёт о рекламе', reportCopied: 'Отчёт скопирован в буфер обмена',
             reportFailed: 'Не удалось скопировать автоматически - выделите и скопируйте текст ниже',
-            openIssue: 'Открыть issue на GitHub', feedback: 'Отзыв на GreasyFork', close: 'Закрыть'
+            openIssue: 'Открыть issue на GitHub', feedback: 'Отзыв на GreasyFork', close: 'Закрыть',
+            shortcuts: 'Горячие клавиши', shortcutsHint: 'Нажмите на сочетание, затем введите новые клавиши. Esc отменяет.',
+            pressKeys: 'Нажмите клавиши…', resetDefaults: 'Сбросить', rememberSpeed: 'Запоминать скорость для новых видео',
+            shortcutSeekBack10: 'Назад на 10 секунд', shortcutSeekForward10: 'Вперёд на 10 секунд',
+            shortcutSeekBack30: 'Назад на 30 секунд', shortcutSeekForward30: 'Вперёд на 30 секунд',
+            shortcutSpeedUp: 'Ускорить', shortcutSpeedDown: 'Замедлить', shortcutSpeedReset: 'Сбросить скорость',
+            shortcutCinemaMode: 'Режим кино', shortcutLoopVideo: 'Повтор видео', shortcutPip: 'Картинка в картинке',
+            shortcutScreenshot: 'Копировать кадр', shortcutOpenShortcuts: 'Настройки клавиш',
+            frameCopied: 'Кадр скопирован в буфер обмена', frameSaved: 'Кадр сохранён как PNG',
+            frameFailed: 'Не удалось захватить кадр'
         },
         'pt-BR': {
             debug: 'Depuração no console', ytLogo: 'Logotipo do YouTube Premium', musicLogo: 'Logotipo do YouTube Music Premium',
@@ -120,7 +174,16 @@
             total: 'eventos no total', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Copiar relatório de anúncios', reportCopied: 'Relatório copiado para a área de transferência',
             reportFailed: 'Não foi possível copiar automaticamente - selecione e copie o texto abaixo',
-            openIssue: 'Abrir issue no GitHub', feedback: 'Comentários no GreasyFork', close: 'Fechar'
+            openIssue: 'Abrir issue no GitHub', feedback: 'Comentários no GreasyFork', close: 'Fechar',
+            shortcuts: 'Atalhos de teclado', shortcutsHint: 'Clique em um atalho e pressione as novas teclas. Esc cancela.',
+            pressKeys: 'Pressione as teclas…', resetDefaults: 'Restaurar padrões', rememberSpeed: 'Lembrar velocidade em novos vídeos',
+            shortcutSeekBack10: 'Voltar 10 segundos', shortcutSeekForward10: 'Avançar 10 segundos',
+            shortcutSeekBack30: 'Voltar 30 segundos', shortcutSeekForward30: 'Avançar 30 segundos',
+            shortcutSpeedUp: 'Aumentar velocidade', shortcutSpeedDown: 'Diminuir velocidade', shortcutSpeedReset: 'Redefinir velocidade',
+            shortcutCinemaMode: 'Modo cinema', shortcutLoopVideo: 'Repetir vídeo', shortcutPip: 'Picture-in-Picture',
+            shortcutScreenshot: 'Copiar quadro do vídeo', shortcutOpenShortcuts: 'Configurações de atalhos',
+            frameCopied: 'Quadro copiado para a área de transferência', frameSaved: 'Quadro salvo como PNG',
+            frameFailed: 'Não foi possível capturar o quadro'
         },
         it: {
             debug: 'Debug in console', ytLogo: 'Logo YouTube Premium', musicLogo: 'Logo YouTube Music Premium',
@@ -128,7 +191,16 @@
             total: 'eventi totali', pass: 'SELFTEST PASS', fail: 'SELFTEST FAIL',
             copyReport: 'Copia rapporto annunci', reportCopied: 'Rapporto copiato negli appunti',
             reportFailed: 'Copia automatica non riuscita: seleziona e copia il testo sotto',
-            openIssue: 'Apri issue su GitHub', feedback: 'Feedback su GreasyFork', close: 'Chiudi'
+            openIssue: 'Apri issue su GitHub', feedback: 'Feedback su GreasyFork', close: 'Chiudi',
+            shortcuts: 'Scorciatoie da tastiera', shortcutsHint: 'Fai clic su una scorciatoia e premi i nuovi tasti. Esc annulla.',
+            pressKeys: 'Premi i tasti…', resetDefaults: 'Ripristina', rememberSpeed: 'Ricorda velocità sui nuovi video',
+            shortcutSeekBack10: 'Indietro di 10 secondi', shortcutSeekForward10: 'Avanti di 10 secondi',
+            shortcutSeekBack30: 'Indietro di 30 secondi', shortcutSeekForward30: 'Avanti di 30 secondi',
+            shortcutSpeedUp: 'Aumenta velocità', shortcutSpeedDown: 'Riduci velocità', shortcutSpeedReset: 'Reimposta velocità',
+            shortcutCinemaMode: 'Modalità cinema', shortcutLoopVideo: 'Ripeti video', shortcutPip: 'Picture-in-Picture',
+            shortcutScreenshot: 'Copia fotogramma', shortcutOpenShortcuts: 'Impostazioni scorciatoie',
+            frameCopied: 'Fotogramma copiato negli appunti', frameSaved: 'Fotogramma salvato come PNG',
+            frameFailed: 'Impossibile catturare il fotogramma'
         }
     };
 
@@ -177,6 +249,12 @@
         }
         try {
             menuIds.copyReport = registerMenu(`Nexus Patch → ${T.copyReport}`, () => copyAdReport());
+        } catch (e) {}
+        if (menuIds.shortcuts !== undefined && unregisterMenu) {
+            try { unregisterMenu(menuIds.shortcuts); } catch (e) {}
+        }
+        try {
+            menuIds.shortcuts = registerMenu(`Nexus Patch → ${T.shortcuts}`, () => toggleShortcutPanel());
         } catch (e) {}
     }
 
@@ -434,7 +512,7 @@
         return clean;
     };
 
-    const SCRIPT_VERSION = '5.2.0';
+    const SCRIPT_VERSION = '5.3.0';
     const REPORT_ISSUE_URL = 'https://github.com/enswrdev/yt-nexuspatch/issues/new';
     const REPORT_FEEDBACK_URL = 'https://greasyfork.org/scripts/596625/feedback';
     const REPORT_EVENT_LIMIT = 40;
@@ -946,7 +1024,490 @@
         adDebug.push('engine-ready', { source: location.hostname });
     }
 
+    const SHORTCUT_ACTIONS = [
+        { id: 'seekBack10', label: 'shortcutSeekBack10', def: 'Alt+ArrowLeft', repeat: true },
+        { id: 'seekForward10', label: 'shortcutSeekForward10', def: 'Alt+ArrowRight', repeat: true },
+        { id: 'seekBack30', label: 'shortcutSeekBack30', def: 'Alt+Shift+ArrowLeft', repeat: true },
+        { id: 'seekForward30', label: 'shortcutSeekForward30', def: 'Alt+Shift+ArrowRight', repeat: true },
+        { id: 'speedUp', label: 'shortcutSpeedUp', def: 'Alt+ArrowUp', repeat: true },
+        { id: 'speedDown', label: 'shortcutSpeedDown', def: 'Alt+ArrowDown', repeat: true },
+        { id: 'speedReset', label: 'shortcutSpeedReset', def: 'Alt+0', repeat: false },
+        { id: 'cinemaMode', label: 'shortcutCinemaMode', def: 'Alt+M', repeat: false },
+        { id: 'loopVideo', label: 'shortcutLoopVideo', def: 'Alt+L', repeat: false },
+        { id: 'pip', label: 'shortcutPip', def: 'Alt+P', repeat: false },
+        { id: 'screenshot', label: 'shortcutScreenshot', def: 'Alt+S', repeat: false },
+        { id: 'openShortcuts', label: 'shortcutOpenShortcuts', def: 'Alt+H', repeat: false }
+    ];
+    const SHORTCUT_DEFAULTS = {};
+    SHORTCUT_ACTIONS.forEach(item => { SHORTCUT_DEFAULTS[item.id] = item.def; });
+    const MODIFIER_KEYS = new Set(['Control', 'Alt', 'Shift', 'Meta']);
+    const RATE_STEP = 0.25;
+    const RATE_MIN = 0.25;
+    const RATE_MAX = 4;
+    const CINEMA_STYLE_ID = 'nexus-cinema-style';
+    let rememberSpeed = !!readOption('nx.rememberSpeed', false);
+    let savedSpeed = Number(readOption('nx.speed', 1)) || 1;
+    let cinemaEnabled = false;
+    let shortcutPanelOpen = false;
+    let recordingAction = null;
+    let osdTimer = null;
+    let shortcuts = loadShortcuts();
+
+    function loadShortcuts() {
+        const stored = readOption('nx.shortcuts', null);
+        const map = Object.assign({}, SHORTCUT_DEFAULTS);
+        if (stored && typeof stored === 'object') {
+            SHORTCUT_ACTIONS.forEach(item => {
+                if (typeof stored[item.id] === 'string') map[item.id] = stored[item.id];
+            });
+        }
+        return map;
+    }
+
+    function saveShortcuts() {
+        writeOption('nx.shortcuts', Object.assign({}, shortcuts));
+    }
+
+    function keyNameFromEvent(event) {
+        const code = event.code || '';
+        if (/^Key[A-Z]$/.test(code)) return code.slice(3);
+        if (/^Digit[0-9]$/.test(code)) return code.slice(5);
+        if (/^Numpad[0-9]$/.test(code)) return code;
+        const key = event.key || '';
+        if (key.length === 1) return key.toUpperCase();
+        return key;
+    }
+
+    function comboFromEvent(event) {
+        const key = keyNameFromEvent(event);
+        if (!key || MODIFIER_KEYS.has(key) || MODIFIER_KEYS.has(event.key)) return '';
+        const parts = [];
+        if (event.ctrlKey) parts.push('Ctrl');
+        if (event.altKey) parts.push('Alt');
+        if (event.shiftKey) parts.push('Shift');
+        if (event.metaKey) parts.push('Meta');
+        if (!parts.length) return '';
+        parts.push(key);
+        return parts.join('+');
+    }
+
+    function isTypingTarget(target) {
+        if (!target || target.nodeType !== 1) return false;
+        if (target.isContentEditable) return true;
+        const tag = target.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return true;
+        try {
+            return !!target.closest('[contenteditable="true"], [contenteditable=""]');
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function findShortcutAction(combo) {
+        for (const item of SHORTCUT_ACTIONS) {
+            if (shortcuts[item.id] && shortcuts[item.id] === combo) return item;
+        }
+        return null;
+    }
+
+    function getActiveVideo() {
+        const primary = document.querySelector('#movie_player video, ytmusic-player video, .html5-video-player video');
+        if (primary) return primary;
+        const videos = Array.prototype.slice.call(document.querySelectorAll('video'));
+        for (const video of videos) {
+            try {
+                const rect = video.getBoundingClientRect();
+                if (rect.width > 60 && rect.height > 40 && video.duration > 0) return video;
+            } catch (e) {}
+        }
+        return videos.length ? videos[0] : null;
+    }
+
+    function showOsd(text) {
+        if (!text || !document.body) return;
+        let osd = document.getElementById('nexus-osd');
+        if (!osd) {
+            osd = document.createElement('div');
+            osd.id = 'nexus-osd';
+            osd.style.cssText = 'position:fixed;top:72px;left:50%;transform:translateX(-50%);z-index:2147483647;padding:8px 14px;border-radius:999px;background:rgba(0,0,0,.82);color:#fff;font:600 13px/1.2 system-ui,-apple-system,sans-serif;pointer-events:none;opacity:0;transition:opacity .18s ease;';
+            document.body.appendChild(osd);
+        }
+        osd.textContent = text;
+        osd.style.opacity = '1';
+        clearTimeout(osdTimer);
+        osdTimer = setTimeout(() => { if (osd.isConnected) osd.style.opacity = '0'; }, 1100);
+    }
+
+    function formatRate(rate) {
+        return (Math.round(rate * 100) / 100) + '×';
+    }
+
+    function setPlaybackRate(video, rate) {
+        const clamped = Math.min(RATE_MAX, Math.max(RATE_MIN, Math.round(rate / RATE_STEP) * RATE_STEP));
+        const player = document.getElementById('movie_player');
+        if (player && typeof player.setPlaybackRate === 'function') {
+            try { player.setPlaybackRate(clamped); } catch (e) {}
+        }
+        try { video.playbackRate = clamped; } catch (e) {}
+        if (rememberSpeed) {
+            savedSpeed = clamped;
+            writeOption('nx.speed', clamped);
+        }
+        return clamped;
+    }
+
+    function reapplySavedSpeed() {
+        if (!rememberSpeed) return;
+        const player = document.getElementById('movie_player');
+        if (player && player.classList.contains('ad-showing')) return;
+        const video = getActiveVideo();
+        if (!video || !video.duration) return;
+        if (Math.abs((video.playbackRate || 1) - savedSpeed) > 0.001) setPlaybackRate(video, savedSpeed);
+    }
+
+    function cinemaCss() {
+        return `
+html.nx-cinema, html.nx-cinema body { background: #000 !important; overflow: hidden !important; }
+html.nx-cinema ytd-masthead, html.nx-cinema #masthead-container, html.nx-cinema #guide, html.nx-cinema tp-yt-app-drawer,
+html.nx-cinema #secondary, html.nx-cinema #below, html.nx-cinema ytd-comments, html.nx-cinema ytd-watch-metadata,
+html.nx-cinema #chat, html.nx-cinema #chat-container,
+html.nx-cinema ytmusic-nav-bar, html.nx-cinema ytmusic-guide-renderer, html.nx-cinema ytmusic-tabs, html.nx-cinema #nav-bar-background {
+    display: none !important;
+}
+html.nx-cinema #movie_player {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 2147483000 !important;
+    background: #000 !important;
+}
+html.nx-cinema #movie_player video {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+}
+html.nx-cinema #movie_player .ytp-chrome-bottom {
+    width: calc(100% - 24px) !important;
+}
+`;
+    }
+
+    function toggleCinema() {
+        cinemaEnabled = !cinemaEnabled;
+        let style = document.getElementById(CINEMA_STYLE_ID);
+        if (cinemaEnabled) {
+            if (!style) {
+                style = document.createElement('style');
+                style.id = CINEMA_STYLE_ID;
+                style.textContent = cinemaCss();
+                (document.head || document.documentElement).appendChild(style);
+            }
+            document.documentElement.classList.add('nx-cinema');
+        } else {
+            if (style) style.remove();
+            document.documentElement.classList.remove('nx-cinema');
+        }
+        showOsd(T.shortcutCinemaMode + ': ' + (cinemaEnabled ? T.on : T.off));
+    }
+
+    function toggleLoop(video) {
+        video.loop = !video.loop;
+        showOsd(T.shortcutLoopVideo + ': ' + (video.loop ? T.on : T.off));
+    }
+
+    function togglePip(video) {
+        if (document.pictureInPictureElement) {
+            document.exitPictureInPicture().then(
+                () => showOsd(T.shortcutPip + ': ' + T.off),
+                () => {}
+            );
+        } else if (document.pictureInPictureEnabled && typeof video.requestPictureInPicture === 'function') {
+            video.requestPictureInPicture().then(
+                () => showOsd(T.shortcutPip + ': ' + T.on),
+                () => {}
+            );
+        }
+    }
+
+    function captureFrame(video) {
+        if (!video.videoWidth || !video.videoHeight) {
+            showOsd(T.frameFailed);
+            return;
+        }
+        let canvas;
+        try {
+            canvas = document.createElement('canvas');
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            const ctx = canvas.getContext('2d');
+            if (!ctx) throw new Error('no-context');
+            ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+        } catch (e) {
+            showOsd(T.frameFailed);
+            return;
+        }
+        const saveFile = blob => {
+            try {
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = 'nexus-frame-' + new Date().toISOString().replace(/[:.]/g, '-') + '.png';
+                document.body.appendChild(link);
+                link.click();
+                link.remove();
+                setTimeout(() => URL.revokeObjectURL(url), 10000);
+                showOsd(T.frameSaved);
+            } catch (e) {
+                showOsd(T.frameFailed);
+            }
+        };
+        const deliver = blob => {
+            if (typeof ClipboardItem === 'function' && navigator.clipboard && typeof navigator.clipboard.write === 'function') {
+                try {
+                    navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]).then(
+                        () => showOsd(T.frameCopied),
+                        () => saveFile(blob)
+                    );
+                    return;
+                } catch (e) {}
+            }
+            saveFile(blob);
+        };
+        try {
+            canvas.toBlob(blob => {
+                if (blob) deliver(blob);
+                else showOsd(T.frameFailed);
+            }, 'image/png');
+        } catch (e) {
+            showOsd(T.frameFailed);
+        }
+    }
+
+    function executeShortcut(action) {
+        const id = action.id;
+        if (id === 'openShortcuts') {
+            toggleShortcutPanel();
+            return true;
+        }
+        const video = getActiveVideo();
+        if (!video) return false;
+        switch (id) {
+            case 'seekBack10':
+                video.currentTime = Math.max(0, video.currentTime - 10);
+                showOsd('-10s');
+                break;
+            case 'seekForward10':
+                video.currentTime = Math.min(video.duration || video.currentTime + 10, video.currentTime + 10);
+                showOsd('+10s');
+                break;
+            case 'seekBack30':
+                video.currentTime = Math.max(0, video.currentTime - 30);
+                showOsd('-30s');
+                break;
+            case 'seekForward30':
+                video.currentTime = Math.min(video.duration || video.currentTime + 30, video.currentTime + 30);
+                showOsd('+30s');
+                break;
+            case 'speedUp':
+                showOsd(formatRate(setPlaybackRate(video, (video.playbackRate || 1) + RATE_STEP)));
+                break;
+            case 'speedDown':
+                showOsd(formatRate(setPlaybackRate(video, (video.playbackRate || 1) - RATE_STEP)));
+                break;
+            case 'speedReset':
+                showOsd(formatRate(setPlaybackRate(video, 1)));
+                break;
+            case 'cinemaMode':
+                toggleCinema();
+                break;
+            case 'loopVideo':
+                toggleLoop(video);
+                break;
+            case 'pip':
+                togglePip(video);
+                break;
+            case 'screenshot':
+                captureFrame(video);
+                break;
+        }
+        return true;
+    }
+
+    function handleShortcutKeydown(event) {
+        if (recordingAction) {
+            if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
+                event.stopImmediatePropagation();
+                recordingAction = null;
+                renderShortcutPanel();
+                return;
+            }
+            if (MODIFIER_KEYS.has(event.key)) return;
+            const recorded = comboFromEvent(event);
+            if (!recorded) return;
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+            applyShortcutBinding(recordingAction, recorded);
+            recordingAction = null;
+            renderShortcutPanel();
+            return;
+        }
+        if (isTypingTarget(event.target)) return;
+        const combo = comboFromEvent(event);
+        const action = combo ? findShortcutAction(combo) : null;
+        if (shortcutPanelOpen) {
+            if (event.key === 'Escape' || (action && action.id === 'openShortcuts')) {
+                event.preventDefault();
+                event.stopPropagation();
+                event.stopImmediatePropagation();
+                toggleShortcutPanel();
+            }
+            return;
+        }
+        if (!combo || !action) return;
+        if (event.repeat && !action.repeat) {
+            event.preventDefault();
+            return;
+        }
+        if (action.id === 'openShortcuts') {
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+            toggleShortcutPanel();
+            return;
+        }
+        if (!getActiveVideo()) return;
+        const handled = executeShortcut(action);
+        if (handled !== false) {
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+        }
+    }
+
+    function handleShortcutKeyup(event) {
+        if (recordingAction || shortcutPanelOpen) return;
+        if (isTypingTarget(event.target)) return;
+        const combo = comboFromEvent(event);
+        if (!combo) return;
+        const action = findShortcutAction(combo);
+        if (!action || action.id === 'openShortcuts') return;
+        if (!getActiveVideo()) return;
+        event.preventDefault();
+        event.stopPropagation();
+        event.stopImmediatePropagation();
+    }
+
+    function applyShortcutBinding(actionId, combo) {
+        SHORTCUT_ACTIONS.forEach(item => {
+            if (item.id !== actionId && shortcuts[item.id] === combo) shortcuts[item.id] = '';
+        });
+        shortcuts[actionId] = combo;
+        saveShortcuts();
+    }
+
+    function toggleShortcutPanel() {
+        const existing = document.getElementById('nexus-shortcuts-panel');
+        if (existing) {
+            existing.remove();
+            shortcutPanelOpen = false;
+            recordingAction = null;
+            return;
+        }
+        shortcutPanelOpen = true;
+        recordingAction = null;
+        renderShortcutPanel();
+    }
+
+    function renderShortcutPanel() {
+        if (!shortcutPanelOpen || !document.body) return;
+        const previous = document.getElementById('nexus-shortcuts-panel');
+        if (previous) previous.remove();
+        const panel = document.createElement('div');
+        panel.id = 'nexus-shortcuts-panel';
+        panel.style.cssText = 'position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2147483647;width:min(480px,calc(100vw - 32px));max-height:calc(100vh - 48px);overflow:auto;background:#1f1f1f;color:#f1f1f1;border:1px solid #e01e37;border-radius:12px;padding:16px;font:13px/1.45 system-ui,-apple-system,sans-serif;box-shadow:0 16px 48px rgba(0,0,0,.6);';
+        const title = document.createElement('div');
+        title.textContent = T.shortcuts;
+        title.style.cssText = 'font-weight:700;font-size:15px;margin-bottom:4px;';
+        const hint = document.createElement('div');
+        hint.textContent = T.shortcutsHint;
+        hint.style.cssText = 'color:#aaa;font-size:12px;margin-bottom:8px;';
+        panel.append(title, hint);
+        SHORTCUT_ACTIONS.forEach(item => {
+            const row = document.createElement('div');
+            row.style.cssText = 'display:flex;align-items:center;gap:10px;padding:5px 0;border-top:1px solid #2d2d2d;';
+            const label = document.createElement('span');
+            label.textContent = T[item.label];
+            label.style.cssText = 'flex:1;min-width:0;';
+            const button = document.createElement('button');
+            button.type = 'button';
+            const recording = recordingAction === item.id;
+            button.textContent = recording ? T.pressKeys : (shortcuts[item.id] || '—');
+            button.style.cssText = 'min-width:158px;padding:5px 10px;border-radius:7px;border:1px solid ' + (recording ? '#e01e37' : '#3a3a3a') + ';background:' + (recording ? '#3a1118' : '#141414') + ';color:#fff;font:600 12px/1.2 ui-monospace,monospace;cursor:pointer;';
+            button.addEventListener('click', () => {
+                recordingAction = recordingAction === item.id ? null : item.id;
+                renderShortcutPanel();
+            });
+            row.append(label, button);
+            panel.appendChild(row);
+        });
+        const rememberRow = document.createElement('label');
+        rememberRow.style.cssText = 'display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid #2d2d2d;cursor:pointer;';
+        const rememberBox = document.createElement('input');
+        rememberBox.type = 'checkbox';
+        rememberBox.checked = rememberSpeed;
+        rememberBox.addEventListener('change', () => {
+            rememberSpeed = rememberBox.checked;
+            writeOption('nx.rememberSpeed', rememberSpeed);
+            if (rememberSpeed) {
+                const video = getActiveVideo();
+                savedSpeed = video ? (video.playbackRate || 1) : savedSpeed;
+                writeOption('nx.speed', savedSpeed);
+            }
+        });
+        const rememberText = document.createElement('span');
+        rememberText.textContent = T.rememberSpeed;
+        rememberRow.append(rememberBox, rememberText);
+        panel.appendChild(rememberRow);
+        const footer = document.createElement('div');
+        footer.style.cssText = 'display:flex;gap:8px;margin-top:12px;';
+        const base = 'flex:1;text-align:center;padding:8px 10px;border-radius:8px;font:600 12px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;border:0;';
+        const reset = document.createElement('button');
+        reset.type = 'button';
+        reset.textContent = T.resetDefaults;
+        reset.style.cssText = base + 'background:#3a3a3a;color:#fff;';
+        reset.addEventListener('click', () => {
+            shortcuts = Object.assign({}, SHORTCUT_DEFAULTS);
+            saveShortcuts();
+            recordingAction = null;
+            renderShortcutPanel();
+        });
+        const close = document.createElement('button');
+        close.type = 'button';
+        close.textContent = T.close;
+        close.style.cssText = base + 'background:#2a2a2a;color:#ddd;';
+        close.addEventListener('click', () => {
+            shortcutPanelOpen = false;
+            recordingAction = null;
+            panel.remove();
+        });
+        footer.append(reset, close);
+        panel.appendChild(footer);
+        document.body.appendChild(panel);
+    }
+
     function init() {
+        PAGE.addEventListener('keydown', handleShortcutKeydown, true);
+        PAGE.addEventListener('keyup', handleShortcutKeyup, true);
+        document.addEventListener('yt-navigate-finish', () => setTimeout(reapplySavedSpeed, 700));
+        document.addEventListener('loadeddata', () => setTimeout(reapplySavedSpeed, 300), true);
+        document.addEventListener('play', () => setTimeout(reapplySavedSpeed, 300), true);
         if (window.location.hostname.includes('music.youtube.com')) {
             setupYouTubeMusicObserver();
         } else {
