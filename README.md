@@ -58,15 +58,20 @@ Click the userscript manager icon and open the Nexus Patch menu to toggle featur
 | YouTube Premium logo | The custom YouTube logo |
 | YouTube Music Premium logo | The custom YouTube Music logo |
 | Game blocking | Removal of Playables and gaming sections |
+| Shorts blocking | Off by default. Hides Shorts shelves, cards and navigation entries (including the left mini-guide logo) and sends Shorts links to the normal player |
+| Touch menu | Off by default. Adds a touch-friendly row of buttons for every feature under the video title, above the channel name |
 | Ad blocking | Network, cosmetic and player-level ad filtering |
 | Copy ad report | Copies a diagnostic report of the current page and offers GitHub / GreasyFork links |
 | Keyboard shortcuts | Opens the shortcut editor to view, rebind or reset every shortcut |
+| Bookmarks | Opens the timestamp bookmarks of the current video |
 
 Toggles are stored by the userscript manager and survive reloads. Logo toggles are applied and reverted immediately, without reloading the page.
 
+Every toggle also has a numeric default in the `SETTINGS` block at the top of the script (`1` = on, `0` = off), so the starting state can be changed directly in the code.
+
 #### Keyboard Shortcuts
 
-The script listens for keyboard shortcuts while you watch a video on YouTube or YouTube Music. Each action shows a short on-screen indicator. Default shortcuts:
+The script listens for keyboard shortcuts while you watch a video on YouTube or YouTube Music. Each action shows a short on-screen indicator in the top-right corner of the video, so long messages wrap and stay inside the video. Default shortcuts:
 
 | Shortcut | Action |
 |---|---|
@@ -75,14 +80,27 @@ The script listens for keyboard shortcuts while you watch a video on YouTube or 
 | Alt + ↑ | Speed up by 0.25× (range 0.25×–4×) |
 | Alt + ↓ | Slow down by 0.25× |
 | Alt + 0 | Reset speed to 1× |
-| Alt + M | Cinema mode — hides the page around the player and fills the screen |
+| Alt + M | Cinema mode — fills the browser window with the video without entering fullscreen, so the rest of the desktop stays usable. Pressing the player's fullscreen button or `F` leaves cinema mode and switches to real fullscreen |
 | Alt + L | Loop the video on or off |
 | Alt + Shift + ← / → | Back / forward 30 seconds |
-| Alt + P | Picture-in-Picture on or off |
+| Alt + P | Picture-in-Picture on or off (only for a loaded video, never during an ad) |
 | Alt + S | Copy the current video frame to the clipboard (falls back to a PNG download) |
+| Alt + C | Copy the current link with the current time |
+| Alt + B | Add or remove a bookmark at the current time |
+| Alt + Shift + P | Jump to the previous bookmark |
+| Alt + Shift + B | Jump to the next bookmark |
+| Alt + O | Open the bookmarks panel |
 | Alt + H | Open the shortcut settings |
 
-Every shortcut can be changed. Open **Keyboard shortcuts** from the menu (or press Alt + H), click a shortcut and press the new key combination. Esc cancels the recording, and any combination that is already in use is removed from the other action. **Reset defaults** brings the original keys back. Bindings are stored by the userscript manager, so they survive reloads. The same panel has a **Remember speed on new videos** checkbox that keeps your chosen playback speed for the next video. Shortcuts are ignored while you type in a text field and do nothing when no video is present.
+Every shortcut can be changed. Open **Keyboard shortcuts** from the menu (or press Alt + H), click a shortcut and press the new key combination. ESC stops a recording. Outside a recording, ESC closes the panel and discards unsaved changes, while the **Close** button saves them. A combination that is already in use is removed from the other action. **Reset defaults** brings the original keys back. Bindings are stored by the userscript manager, so they survive reloads. The same panel has a **Remember speed on new videos** checkbox that keeps your chosen playback speed for the next video. Shortcuts are ignored while you type in a text field and do nothing when no video is present.
+
+#### Bookmarks
+
+Bookmarks are saved timestamps for a single video. Press Alt + B to save the current time, or press it again near the same time to remove it. Alt + Shift + B jumps to the next bookmark, or back to the first one at the end of the video. Alt + Shift + P jumps to the previous bookmark, or to the last one before the start. Alt + O opens the bookmarks panel, or use **Bookmarks** in the menu. The panel lists every bookmark for the current video, so you can jump to one, give it a name, delete one or add the current time. Names are saved together with the timestamp. Bookmarks are stored by the userscript manager under the video ID, so they stay after a reload. These actions work only on video pages; on the home page they do nothing. Escape closes the panel.
+
+#### Touch Menu
+
+The touch menu is off by default and can be switched on from the menu or the `SETTINGS` block (`touchMenu: 1`). On a watch page it adds one touch-friendly button for each shortcut action — 17 buttons in total — in a scrollable row directly under the video title and above the channel name. Each button shows an icon and its label in your language, and runs the same action as the matching shortcut, so a smart board or tablet without a keyboard can seek, change speed, open cinema mode, loop, use Picture-in-Picture, copy a frame or link, manage bookmarks and open both panels. Buttons for cinema mode, loop and Picture-in-Picture light up in red while they are active.
 
 #### Ad Report
 
@@ -107,6 +125,8 @@ With **Console debug** enabled, every action is printed to the browser console w
 - Hides selected YouTube Premium navigation entries.
 - Removes upgrade-related navigation elements from YouTube Music.
 - Removes YouTube Playables and gaming-related sections.
+- Hides Shorts shelves, Shorts navigation entries (including the mini-guide logo on the left) and Shorts cards in feeds and search results.
+- Sends `/shorts/` links to the normal watch page. Shorts blocking is off by default and can be enabled from the menu or the `SETTINGS` block at the top of the script.
 - Helps maintain a cleaner and less cluttered interface.
 
 ### ⚡ Automatic Adaptation
@@ -197,7 +217,7 @@ yt-nexuspatch/
 ├── README.md
 ├── greasyfork-descriptions.md
 ├── dist/
-│   └── yt-nexuspatch-5.3.0.zip
+│   └── yt-nexuspatch-5.7.0.zip
 ├── social/
 │   └── promo-posts.md
 └── yt-nexuspatch.user.js
